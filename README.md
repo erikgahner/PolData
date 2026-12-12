@@ -278,6 +278,7 @@ Make a new issue in the repository or send me a mail at `erikgahner@gmail.com`.
 - [Swedish Historical Municipal Council Database](https://doi.org/10.7910/DVN/LGAF8A)
 - [The Comparative Legislators Database](https://complegdatabase.com/)
 - [The Dataset of Turkish Political Elites](http://www.tevfikmuratyildirim.com/datasets.html)
+- [The Nazi Party Membership Dataset](https://doi.org/10.7910/DVN/POLB8B)
 - [The Party Personnel Datasets](https://doi.org/10.7910/DVN/Z8AK9Z)
 - [The PopuList](https://popu-list.org/)
 - [The Reed-Smith Japanese House of Representatives Elections Dataset](https://doi.org/10.7910/DVN/QFEPXD)
