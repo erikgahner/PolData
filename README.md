@@ -670,6 +670,7 @@ Make a new issue in the repository or send me a mail at `erikgahner@gmail.com`.
 - [Swedish parliamentary proceedings](https://github.com/swerik-project/the-swedish-parliament-corpus)
 - [The Norwegian Parliamentary Debates Dataset](https://doi.org/10.1038/s41597-024-04142-x)
 - [The UN Security Council Debates](https://doi.org/10.7910/DVN/KGVSYH)
+- [The Weimar Parliament Corpus](https://doi.org/10.5281/zenodo.19180341)
 - [United Nations General Debate Corpus](https://github.com/sjankin/UnitedNations)
 
 ### Protest
